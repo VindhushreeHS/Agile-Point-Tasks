@@ -1,0 +1,66 @@
+.main{
+    border: none;
+    display: flex;
+}
+
+.hour{
+    border: 2px solid maroon;
+    border-radius: 8px;
+    margin-left: 20px;
+    width: 45px;
+    height: 20px;
+}
+
+.col1{
+    border: none;
+    margin-left: 10px;
+}
+
+.min{
+    border: 2px solid maroon;
+    border-radius: 8px;
+    margin-left: 15px;
+    width: 45px;
+    height: 20px;
+}
+
+.col2{
+    border: none;
+    margin-left: 10px;
+}
+
+.sec{
+    border: 2px solid maroon;
+    border-radius: 8px;
+    margin-left: 15px;
+    width: 45px;
+    height: 20px;
+}
+
+.sub{
+    display:flex ;
+    margin: 10px;
+}
+.start{
+    border-radius: 15px;
+    background-color: rgb(53, 169, 53);
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.pause{
+    border-radius: 15px;
+    background-color: rgb(107, 107, 33);
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.reset{
+    border-radius: 15px;
+    background-color: rgb(97, 35, 35);
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+}

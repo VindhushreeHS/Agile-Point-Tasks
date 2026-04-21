@@ -1,0 +1,29 @@
+.main{
+    border: 2px solid black;
+    display: flex;
+    width: 250px;
+}
+
+.hour{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+.min{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+.sec{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+button{
+    margin-top: 8px;
+    padding: 5px;
+    border-radius: 15px;
+}

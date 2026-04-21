@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="./calci.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Smart Calculator</h2>
+
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button onclick="handleCalc('add')">+</button>
+            <button onclick="handleCalc('subtract')">-</button>
+            <button onclick="handleCalc('multiply')">*</button>
+            <button onclick="handleCalc('divide')">/</button>
+            <button onclick="handleCalc('modulus')">%</button>
+        </div>
+
+        <h3 id="result">Result: </h3>
+    </div>
+
+    <script src="./calci.js"></script>
+</body>
+</html>
